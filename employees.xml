@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<Employees>
+ <Employee>
+  <Name>
+   <FirstName>Tom</FirstName>
+   <LastName>Sawyer</LastName>
+  </Name>
+  <Salary>10000</Salary>
+ </Employee>
+ <Employee>
+  <Name>
+   <FirstName>John</FirstName>
+   <LastName>Herold</LastName>
+  </Name>
+  <Wage>9500.25</Wage>
+ </Employee>
+</Employees>
